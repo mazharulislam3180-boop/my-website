@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<title>A.R. Agro – Monsuria Point, Kanaighat</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+background: #f5f5f5;
+color: #222;
+}
+header {
+background: #2f7d32;
+color: #fff;
+padding: 20px;
+text-align: center;
+}
+header h1 {
+margin: 0;
+font-size: 28px;
+}
+header p {
+margin: 5px 0;
+font-size: 14px;
+}
+.container {
+max-width: 1000px;
+margin: 0 auto;
+padding: 20px;
+}
+.intro {
+background: #ffffff;
+padding: 15px 20px;
+border-radius: 8px;
+margin-bottom: 20px;
+box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+}
+.intro h2 {
+margin-top: 0;
+}
+.cows-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+gap: 20px;
+}
+.cow-card {
+background: #ffffff;
+border-radius: 8px;
+box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+overflow: hidden;
+display: flex;
+flex-direction: column;
+}
+.cow-image {
+width: 100%;
+height: 180px;
+background: #ddd;
+display: flex;
+align-items: center;
+justify-content: center;
+color: #555;
+font-size: 14px;
+}
+.cow-content {
+padding: 12px 15px 15px;
+flex: 1;
+}
+.cow-content h3 {
+margin: 0 0 8px;
+font-size: 18px;
+}
+.cow-details {
+font-size: 14px;
+line-height: 1.5;
+margin-bottom: 10px;
+}
+.cow-details span {
+display: block;
+}
+.book-btn {
+display: inline-block;
+padding: 8px 14px;
+background: #2f7d32;
+color: #fff;
+text-decoration: none;
+border-radius: 4px;
+font-size: 14px;
+}
+.book-btn:hover {
+background: #256428;
+}
+.note {
+font-size: 12px;
+color: #666;
+margin-top: 6px;
+}
+.visit-section, .contact-section {
+background: #ffffff;
+padding: 15px 20px;
+border-radius: 8px;
+margin-top: 20px;
+box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+}
+.visit-section h2, .contact-section h2 {
+margin-top: 0;
+}
+footer {
+text-align: center;
+font-size: 12px;
+color: #777;
+padding: 15px 10px 25px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>A.R. Agro – Cattle Farm</h1>
+<p>Monsuria Point, Kanaighat Municipality, Sylhet, Bangladesh</p>
+</header>
+
+<div class="container">
+
+<section class="intro">
+<h2>আমাদের সম্পর্কে</h2>
+<p>
+A.R. Agro একটি cattle fattening ও agro farm, যেখানে আমরা স্বাস্থ্যকর ও যত্নসহকারে
+গরু লালন পালন করি। এখানে আপনি গরুর <strong>weight, price ও picture</strong> দেখে
+সহজেই বুক করতে পারবেন।
+</p>
+</section>
+
+<section>
+<h2>উপলব্ধ গরুসমূহ (Sample)</h2>
+<p style="font-size:14px;">
+নিচের গুলো শুধু উদাহরণ। তুমি পরে নিজে গরুর আসল ছবি, weight ও price লিখে update করবে।
+</p>
+
+<div class="cows-grid">
+
+<!-- Cow 1 -->
+<div class="cow-card">
+<div class="cow-image">
+এখানে Cow 1 এর ছবি আসবে
+</div>
+<div class="cow-content">
+<h3>Cow #1 – শাহীওয়াল ক্রস</h3>
+<div class="cow-details">
+<span><strong>Weight:</strong> 320 kg (approx)</span>
+<span><strong>Price:</strong> ১,২৫,০০০ টাকা (approx)</span>
+<span><strong>Location:</strong> Monsuria Point, Kanaighat</span>
+</div>
+<a class="book-btn" href="mailto:info@aragro.com?subject=Cow%20%231%20Booking%20Request&body=Assalamu%20Alaikum,%0D%0A%0D%0AAmi%20Cow%20%231%20book%20korte%20chai.%0D%0AName:%0D%0APhone:%0D%0AVisit%20Date:%0D%0A%0D%0AThanks.">
+এই গরু বুক করুন (Email)
+</a>
+<p class="note">
+বুক করার পর আমাদের সিস্টেম থেকে আপনাকে খামার ভিজিটের জন্য একটি invitation message পাঠানো হবে।
+</p>
+</div>
+</div>
+
+<!-- Cow 2 -->
+<div class="cow-card">
+<div class="cow-image">
+এখানে Cow 2 এর ছবি আসবে
+</div>
+<div class="cow-content">
+<h3>Cow #2 – দেশি গরু</h3>
+<div class="cow-details">
+<span><strong>Weight:</strong> 280 kg (approx)</span>
+<span><strong>Price:</strong> ১,১০,০০০ টাকা (approx)</span>
+<span><strong>Location:</strong> Monsuria Point, Kanaighat</span>
+</div>
+<a class="book-btn" href="mailto:info@aragro.com?subject=Cow%20%232%20Booking%20Request&body=Assalamu%20Alaikum,%0D%0A%0D%0AAmi%20Cow%20%232%20book%20korte%20chai.%0D%0AName:%0D%0APhone:%0D%0AVisit%20Date:%0D%0A%0D%0AThanks.">
+এই গরু বুক করুন (Email)
+</a>
+<p class="note">
+বুক করার পর আপনাকে খামার ভিজিটের জন্য আলাদা message/invitation পাঠানো হবে।
+</p>
+</div>
+</div>
+
+<!-- Cow 3 -->
+<div class="cow-card">
+<div class="cow-image">
+এখানে Cow 3 এর ছবি আসবে
+</div>
+<div class="cow-content">
+<h3>Cow #3 – ফ্যাটেনিং গরু</h3>
+<div class="cow-details">
+<span><strong>Weight:</strong> 350 kg (approx)</span>
+<span><strong>Price:</strong> ১,৪০,০০০ টাকা (approx)</span>
+<span><strong>Location:</strong> Monsuria Point, Kanaighat</span>
+</div>
+<a class="book-btn" href="mailto:info@aragro.com?subject=Cow%20%233%20Booking%20Request&body=Assalamu%20Alaikum,%0D%0A%0D%0AAmi%20Cow%20%233%20book%20korte%20chai.%0D%0AName:%0D%0APhone:%0D%0AVisit%20Date:%0D%0A%0D%0AThanks.">
+এই গরু বুক করুন (Email)
+</a>
+<p class="note">
+বুক confirm হলে আপনাকে খামার ভিজিটের তারিখ ও সময়সহ invitation পাঠানো হবে।
+</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="visit-section">
+<h2>খামার ভিজিট ও বুকিং সিস্টেম</h2>
+<p>
+গ্রাহক যখন কোনো গরু বুক করবেন, তখন আমরা তাদেরকে একটি
+<strong>খামার ভিজিট invitation message</strong> পাঠাবো—যেখানে তারিখ, সময় ও location
+mention থাকবে।
+</p>
+<p>
+Address: Monsuria Point, Kanaighat Municipality, Sylhet, Bangladesh.
+</p>
+</section>
+
+<section class="contact-section">
+<h2>যোগাযোগ</h2>
+<p>
+বুকিং বা তথ্যের জন্য আমাদের সাথে যোগাযোগ করুন:
+</p>
+<ul style="font-size:14px; line-height:1.6;">
+<li><strong>Phone:</strong> +8801316404752</li>
+<li><strong>Email:</strong> info@aragro.com </li>
+<li><strong>Location:</strong> Monsuria Point, Kanaighat Municipality, Sylhet</li>
+</ul>
+</section>
+
+</div>
+
+<footer>
+&copy; A.R. Agro – Monsuria Point, Kanaighat Municipality, Sylhet, Bangladesh.
+</footer>
+
+</body>
+</html>
